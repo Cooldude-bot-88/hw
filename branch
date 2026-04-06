@@ -1,0 +1,6 @@
+git branch new-branch
+git checkout new-branch
+git add .
+git commit -m "Changes on new branch"
+git checkout master
+git merge new-branch
